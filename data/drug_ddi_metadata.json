@@ -1,0 +1,10 @@
+{
+  "source": "OGB ogbl-ddi",
+  "num_nodes": 4267,
+  "num_edges": 2135822,
+  "num_train_edges": 1067911,
+  "num_val_edges": 133489,
+  "num_test_edges": 133489,
+  "num_rare_nodes": 141,
+  "rare_threshold": 5
+}
